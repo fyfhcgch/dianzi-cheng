@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">电子秤</string>
+    <string name="weight_display">0.0 g</string>
+    <string name="calibrate_button">校准</string>
+    <string name="tare_button">去皮</string>
+    <string name="instructions">将手机平放在桌面上，点击校准后放置物品进行称重</string>
+    <string name="calibrating">校准中...</string>
+    <string name="calibrated">校准完成</string>
+    <string name="place_item">请放置物品</string>
+    <string name="signal_excellent">信号优</string>
+    <string name="signal_good">信号良</string>
+    <string name="signal_fair">信号中</string>
+    <string name="signal_poor">信号差</string>
+    <string name="signal_processing">信号处理优化中</string>
+    <string name="device_stable">设备稳定</string>
+    <string name="device_moving">设备运动中</string>
+    <string name="motion_confidence">运动置信度: %.1f%%</string>
+</resources>
